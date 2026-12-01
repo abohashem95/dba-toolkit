@@ -6,8 +6,16 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
+- [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🗄️ Storage and space](#storage) (1)
+
+## 📡 Monitoring
+<a id="monitoring"></a>
+
+| Script | What it does |
+|---|---|
+| [log_switch_frequency.sql](monitoring/log_switch_frequency.sql) | Redo log switches per day and per hour, per RAC instance. |
 
 ## 💾 Backup and recovery
 <a id="backup-recovery"></a>
