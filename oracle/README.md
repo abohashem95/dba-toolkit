@@ -6,7 +6,15 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
+- [💾 Backup and recovery](#backup-recovery) (1)
 - [🗄️ Storage and space](#storage) (1)
+
+## 💾 Backup and recovery
+<a id="backup-recovery"></a>
+
+| Script | What it does |
+|---|---|
+| [rman_backup_status.sql](backup-recovery/rman_backup_status.sql) | Recent RMAN jobs, split into database backups and archivelog backups, with status, duration and output size. |
 
 ## 🗄️ Storage and space
 <a id="storage"></a>

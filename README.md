@@ -21,7 +21,7 @@ Pick the technology, then the task. Each technology page lists every script with
 <!-- INDEX:START -->
 | Technology | Scripts | Topics |
 |---|---|---|
-| 🔴 [Oracle Database](oracle/README.md) | 1 | 🗄️ Storage and space |
+| 🔴 [Oracle Database](oracle/README.md) | 2 | 💾 Backup and recovery, 🗄️ Storage and space |
 <!-- INDEX:END -->
 
 Every technology uses the same task folders, so you always know where to look:
