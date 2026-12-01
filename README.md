@@ -22,7 +22,7 @@ Pick the technology, then the task. Each technology page lists every script with
 | Technology | Scripts | Topics |
 |---|---|---|
 | 🔴 [Oracle Database](oracle/README.md) | 3 | 📡 Monitoring, 💾 Backup and recovery, 🗄️ Storage and space |
-| 🐘 [PostgreSQL](postgresql/README.md) | 1 | 📡 Monitoring |
+| 🐘 [PostgreSQL](postgresql/README.md) | 2 | 📡 Monitoring, 🛡️ High availability |
 <!-- INDEX:END -->
 
 Every technology uses the same task folders, so you always know where to look:
