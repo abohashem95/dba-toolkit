@@ -7,6 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [📡 Monitoring](#monitoring) (1)
+- [🛡️ High availability](#high-availability) (1)
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
@@ -14,5 +15,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [tempdb_usage_by_session.sql](monitoring/tempdb_usage_by_session.sql) | Who is filling tempdb right now. |
+
+## 🛡️ High availability
+<a id="high-availability"></a>
+
+| Script | What it does |
+|---|---|
+| [ag_health.sql](high-availability/ag_health.sql) | Always On Availability Group health in one place: 1. |
 
 ⬅️ [Back to all technologies](../README.md)
