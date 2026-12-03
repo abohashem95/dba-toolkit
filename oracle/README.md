@@ -9,7 +9,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🩺 Health check](#health-check) (1)
 - [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (1)
-- [🗄️ Storage and space](#storage) (1)
+- [🗄️ Storage and space](#storage) (2)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -37,6 +37,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [fra_usage.sql](storage/fra_usage.sql) | Fast Recovery Area (FRA) usage: total, used, reclaimable, real "% full" (what is left after Oracle can reclaim obsolete files), and which file types use the space. |
 | [tablespace_usage.sql](storage/tablespace_usage.sql) | Space usage for every permanent and temporary tablespace, including how close each one is to its autoextend maximum. |
 
 ⬅️ [Back to all technologies](../README.md)
