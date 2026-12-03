@@ -6,9 +6,17 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
+- [🩺 Health check](#health-check) (1)
 - [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🗄️ Storage and space](#storage) (1)
+
+## 🩺 Health check
+<a id="health-check"></a>
+
+| Script | What it does |
+|---|---|
+| [daily_health_check.sql](health-check/daily_health_check.sql) | One-page morning check for an Oracle database (single instance or RAC): instances, alert log errors, Data Guard apply gap, last RMAN jobs, ASM space, FRA, tablespaces, blocking locks and failed scheduler jobs. |
 
 ## 📡 Monitoring
 <a id="monitoring"></a>

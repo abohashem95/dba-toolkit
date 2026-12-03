@@ -21,7 +21,7 @@ Pick the technology, then the task. Each technology page lists every script with
 <!-- INDEX:START -->
 | Technology | Scripts | Topics |
 |---|---|---|
-| 🔴 [Oracle Database](oracle/README.md) | 3 | 📡 Monitoring, 💾 Backup and recovery, 🗄️ Storage and space |
+| 🔴 [Oracle Database](oracle/README.md) | 4 | 🩺 Health check, 📡 Monitoring, 💾 Backup and recovery, 🗄️ Storage and space |
 | 🟥 [Microsoft SQL Server](sqlserver/README.md) | 2 | 📡 Monitoring, 🛡️ High availability |
 | 🐘 [PostgreSQL](postgresql/README.md) | 2 | 📡 Monitoring, 🛡️ High availability |
 | 🐬 [MySQL / MariaDB](mysql/README.md) | 4 | 💾 Backup and recovery |
