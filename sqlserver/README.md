@@ -6,7 +6,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
-- [📡 Monitoring](#monitoring) (1)
+- [📡 Monitoring](#monitoring) (2)
 - [🛡️ High availability](#high-availability) (1)
 
 ## 📡 Monitoring
@@ -14,6 +14,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [dbadash (guide)](monitoring/dbadash/README.md) | How I set up monitoring and email alerting for about 30 SQL Server instances on mixed versions, so the team learns about problems the same day instead of finding them later. |
 | [tempdb_usage_by_session.sql](monitoring/tempdb_usage_by_session.sql) | Who is filling tempdb right now. |
 
 ## 🛡️ High availability
