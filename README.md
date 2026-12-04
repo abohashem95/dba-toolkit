@@ -25,7 +25,7 @@ Pick the technology, then the task. Each technology page lists every script with
 | 🟥 [Microsoft SQL Server](sqlserver/README.md) | 3 | 📡 Monitoring, 🛡️ High availability |
 | 🐘 [PostgreSQL](postgresql/README.md) | 2 | 📡 Monitoring, 🛡️ High availability |
 | 🐬 [MySQL / MariaDB](mysql/README.md) | 4 | 💾 Backup and recovery |
-| 🧰 [Data platform tools (Superset, Trino, Docker)](tools/README.md) | 1 | 📡 Monitoring |
+| 🧰 [Data platform tools (Superset, Trino, Docker)](tools/README.md) | 2 | 📡 Monitoring, 🧹 Maintenance |
 <!-- INDEX:END -->
 
 Every technology uses the same task folders, so you always know where to look:
