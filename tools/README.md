@@ -7,7 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [📡 Monitoring](#monitoring) (1)
-- [🧱 Installation](#installation) (3)
+- [🧱 Installation](#installation) (5)
 - [🧹 Maintenance](#maintenance) (1)
 - [🚑 Troubleshooting](#troubleshooting) (1)
 
@@ -23,6 +23,8 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [docker/install_docker.sh](installation/docker/install_docker.sh) | Install Docker Engine on a RHEL-family server, optionally on a custom data directory, and start it at boot. |
+| [docker/n8n_container.sh](installation/docker/n8n_container.sh) | Run n8n in Docker with a persistent volume and automatic restart. |
 | [superset (guide)](installation/superset/README.md) | Step-by-step production-style install of Apache Superset with a PostgreSQL metadata database, Redis cache, Celery workers and systemd services. |
 | [superset/superset_config.py](installation/superset/superset_config.py) | Sample Apache Superset 5 configuration with a PostgreSQL metadata DB, Redis cache and Celery for SQL Lab. |
 | [trino (guide)](installation/trino/README.md) | Run a single-node Trino container, connect it to a MongoDB replica set and expose it to Apache Superset. |
