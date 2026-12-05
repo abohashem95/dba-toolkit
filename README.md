@@ -23,7 +23,7 @@ Pick the technology, then the task. Each technology page lists every script with
 |---|---|---|
 | 🔴 [Oracle Database](oracle/README.md) | 5 | 🩺 Health check, 📡 Monitoring, 💾 Backup and recovery, 🗄️ Storage and space |
 | 🟥 [Microsoft SQL Server](sqlserver/README.md) | 3 | 📡 Monitoring, 🛡️ High availability |
-| 🐘 [PostgreSQL](postgresql/README.md) | 2 | 📡 Monitoring, 🛡️ High availability |
+| 🐘 [PostgreSQL](postgresql/README.md) | 3 | 📡 Monitoring, 💾 Backup and recovery, 🛡️ High availability |
 | 🐬 [MySQL / MariaDB](mysql/README.md) | 4 | 💾 Backup and recovery |
 | 🧰 [Data platform tools (Superset, Trino, Docker)](tools/README.md) | 4 | 📡 Monitoring, 🧱 Installation, 🧹 Maintenance |
 <!-- INDEX:END -->

@@ -7,6 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [📡 Monitoring](#monitoring) (1)
+- [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (1)
 
 ## 📡 Monitoring
@@ -15,6 +16,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [blocking_sessions.sql](monitoring/blocking_sessions.sql) | Find who is blocking whom, what they are running, and for how long. |
+
+## 💾 Backup and recovery
+<a id="backup-recovery"></a>
+
+| Script | What it does |
+|---|---|
+| [pg_dump_daily.sh](backup-recovery/pg_dump_daily.sh) | Take a daily compressed pg_dump of one database and delete dumps older than N days. |
 
 ## 🛡️ High availability
 <a id="high-availability"></a>
