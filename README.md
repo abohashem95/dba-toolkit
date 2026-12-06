@@ -25,6 +25,7 @@ Pick the technology, then the task. Each technology page lists every script with
 | 🟥 [Microsoft SQL Server](sqlserver/README.md) | 3 | 📡 Monitoring, 🛡️ High availability |
 | 🐘 [PostgreSQL](postgresql/README.md) | 3 | 📡 Monitoring, 💾 Backup and recovery, 🛡️ High availability |
 | 🐬 [MySQL / MariaDB](mysql/README.md) | 4 | 💾 Backup and recovery |
+| 🍃 [MongoDB](mongodb/README.md) | 1 | 🧱 Installation |
 | 🟡 [ClickHouse](clickhouse/README.md) | 1 | 🩺 Health check |
 | 🧰 [Data platform tools (Superset, Trino, Docker)](tools/README.md) | 9 | 📡 Monitoring, 🧱 Installation, 🧹 Maintenance, 🚑 Troubleshooting |
 <!-- INDEX:END -->
