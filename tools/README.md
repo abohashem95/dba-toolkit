@@ -8,7 +8,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 - [📡 Monitoring](#monitoring) (1)
 - [🧱 Installation](#installation) (5)
-- [🧹 Maintenance](#maintenance) (1)
+- [🧹 Maintenance](#maintenance) (2)
 - [🚑 Troubleshooting](#troubleshooting) (1)
 
 ## 📡 Monitoring
@@ -34,6 +34,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [docker/upgrade_container_image.sh](maintenance/docker/upgrade_container_image.sh) | Upgrade a container to a new image tag after backing up its data volume, keeping the old container for rollback. |
 | [superset/superset_delete_user_data.sql](maintenance/superset/superset_delete_user_data.sql) | Remove a Superset user's data and hand shared objects over to another user so the user can be deleted. |
 
 ## 🚑 Troubleshooting
