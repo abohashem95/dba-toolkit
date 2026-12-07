@@ -7,6 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [🩺 Health check](#health-check) (1)
+- [💾 Backup and recovery](#backup-recovery) (1)
 - [🧱 Installation](#installation) (1)
 - [⬆️ Patching and upgrade](#patching-upgrade) (1)
 
@@ -16,6 +17,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [replica_set_health.js](health-check/replica_set_health.js) | Show every replica set member with state, health, uptime and replication lag, and flag problems. |
+
+## 💾 Backup and recovery
+<a id="backup-recovery"></a>
+
+| Script | What it does |
+|---|---|
+| [mongodump_backup.sh](backup-recovery/mongodump_backup.sh) | Take a compressed, point-in-time mongodump archive of a replica set and delete archives older than N days. |
 
 ## 🧱 Installation
 <a id="installation"></a>
