@@ -6,7 +6,16 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
+- [🩺 Health check](#health-check) (1)
 - [🧱 Installation](#installation) (1)
+- [⬆️ Patching and upgrade](#patching-upgrade) (1)
+
+## 🩺 Health check
+<a id="health-check"></a>
+
+| Script | What it does |
+|---|---|
+| [replica_set_health.js](health-check/replica_set_health.js) | Show every replica set member with state, health, uptime and replication lag, and flag problems. |
 
 ## 🧱 Installation
 <a id="installation"></a>
@@ -14,5 +23,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [replica-set (guide)](installation/replica-set/README.md) | Install MongoDB Community on RHEL-compatible Linux, put the data on its own LVM volume, and build a secured replica set. |
+
+## ⬆️ Patching and upgrade
+<a id="patching-upgrade"></a>
+
+| Script | What it does |
+|---|---|
+| [rolling-patch (guide)](patching-upgrade/rolling-patch/README.md) | Apply a minor release to a replica set on RHEL one member at a time, with the primary patched last. |
 
 ⬅️ [Back to all technologies](../README.md)
