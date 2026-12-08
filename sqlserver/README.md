@@ -7,7 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [📡 Monitoring](#monitoring) (2)
-- [🛡️ High availability](#high-availability) (1)
+- [🛡️ High availability](#high-availability) (2)
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
@@ -23,5 +23,6 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [ag_health.sql](high-availability/ag_health.sql) | Always On Availability Group health in one place: 1. |
+| [replication/p2p_add_drop_article.sql](high-availability/replication/p2p_add_drop_article.sql) | Add or drop a table article in an existing peer-to-peer replication topology, with pre-checks and verification on every node. |
 
 ⬅️ [Back to all technologies](../README.md)
