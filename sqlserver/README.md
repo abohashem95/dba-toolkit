@@ -8,6 +8,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 - [📡 Monitoring](#monitoring) (2)
 - [🛡️ High availability](#high-availability) (2)
+- [🧹 Maintenance](#maintenance) (1)
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
@@ -24,5 +25,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [ag_health.sql](high-availability/ag_health.sql) | Always On Availability Group health in one place: 1. |
 | [replication/p2p_add_drop_article.sql](high-availability/replication/p2p_add_drop_article.sql) | Add or drop a table article in an existing peer-to-peer replication topology, with pre-checks and verification on every node. |
+
+## 🧹 Maintenance
+<a id="maintenance"></a>
+
+| Script | What it does |
+|---|---|
+| [transaction_log_review.sql](maintenance/transaction_log_review.sql) | Show why transaction logs are large or not truncating, and generate (not run) safe log backup and one-time shrink commands. |
 
 ⬅️ [Back to all technologies](../README.md)
