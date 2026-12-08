@@ -10,6 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🧱 Installation](#installation) (1)
 - [⬆️ Patching and upgrade](#patching-upgrade) (1)
+- [🧹 Maintenance](#maintenance) (1)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -38,5 +39,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [rolling-patch (guide)](patching-upgrade/rolling-patch/README.md) | Apply a minor release to a replica set on RHEL one member at a time, with the primary patched last. |
+
+## 🧹 Maintenance
+<a id="maintenance"></a>
+
+| Script | What it does |
+|---|---|
+| [clone_database.sh](maintenance/clone_database.sh) | Copy a MongoDB database to a new name on the same deployment, including indexes, without an intermediate file. |
 
 ⬅️ [Back to all technologies](../README.md)
