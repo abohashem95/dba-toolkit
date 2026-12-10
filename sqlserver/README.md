@@ -9,7 +9,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [📡 Monitoring](#monitoring) (3)
 - [⚡ Performance tuning](#performance) (1)
 - [🛡️ High availability](#high-availability) (2)
-- [🧹 Maintenance](#maintenance) (2)
+- [🧹 Maintenance](#maintenance) (3)
 - [🚑 Troubleshooting](#troubleshooting) (1)
 
 ## 📡 Monitoring
@@ -42,6 +42,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [change_database_collation.sql](maintenance/change_database_collation.sql) | Change a database default collation safely: pre-checks for blockers, the guarded ALTER, and a list of columns still on the old collation. |
+| [object_search.sql](maintenance/object_search.sql) | Search a database for objects, constraints, columns and code by name, and list recently changed procedures, views and functions. |
 | [transaction_log_review.sql](maintenance/transaction_log_review.sql) | Show why transaction logs are large or not truncating, and generate (not run) safe log backup and one-time shrink commands. |
 
 ## 🚑 Troubleshooting
