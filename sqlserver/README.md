@@ -6,7 +6,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
-- [📡 Monitoring](#monitoring) (2)
+- [📡 Monitoring](#monitoring) (3)
 - [⚡ Performance tuning](#performance) (1)
 - [🛡️ High availability](#high-availability) (2)
 - [🧹 Maintenance](#maintenance) (2)
@@ -17,6 +17,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [dbadash (guide)](monitoring/dbadash/README.md) | How I set up monitoring and email alerting for about 30 SQL Server instances on mixed versions, so the team learns about problems the same day instead of finding them later. |
+| [kill_sessions.sql](monitoring/kill_sessions.sql) | Preview and, only when confirmed, kill user sessions filtered by database, login, application, host, idle time or open transaction. |
 | [tempdb_usage_by_session.sql](monitoring/tempdb_usage_by_session.sql) | Who is filling tempdb right now. |
 
 ## ⚡ Performance tuning
