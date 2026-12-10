@@ -10,6 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [⚡ Performance tuning](#performance) (1)
 - [🛡️ High availability](#high-availability) (2)
 - [🧹 Maintenance](#maintenance) (2)
+- [🚑 Troubleshooting](#troubleshooting) (1)
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
@@ -42,5 +43,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [change_database_collation.sql](maintenance/change_database_collation.sql) | Change a database default collation safely: pre-checks for blockers, the guarded ALTER, and a list of columns still on the old collation. |
 | [transaction_log_review.sql](maintenance/transaction_log_review.sql) | Show why transaction logs are large or not truncating, and generate (not run) safe log backup and one-time shrink commands. |
+
+## 🚑 Troubleshooting
+<a id="troubleshooting"></a>
+
+| Script | What it does |
+|---|---|
+| [corruption_checkdb_repair.sql](troubleshooting/corruption_checkdb_repair.sql) | Investigate SQL Server database corruption (suspect pages, CHECKDB, backup history) and choose the safest recovery path. |
 
 ⬅️ [Back to all technologies](../README.md)
