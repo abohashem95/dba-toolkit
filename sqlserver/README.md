@@ -9,7 +9,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [📡 Monitoring](#monitoring) (3)
 - [⚡ Performance tuning](#performance) (1)
 - [🛡️ High availability](#high-availability) (2)
-- [🗄️ Storage and space](#storage) (1)
+- [🗄️ Storage and space](#storage) (2)
 - [🧹 Maintenance](#maintenance) (3)
 - [🚑 Troubleshooting](#troubleshooting) (1)
 
@@ -43,6 +43,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [largest_tables.sql](storage/largest_tables.sql) | Rank tables by reserved space with row count, data, index and unused size, plus totals per schema. |
+| [table_row_counts.sql](storage/table_row_counts.sql) | List user tables with row count and reserved/used space, largest first, without scanning the tables. |
 
 ## 🧹 Maintenance
 <a id="maintenance"></a>
