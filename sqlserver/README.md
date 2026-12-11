@@ -9,6 +9,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [📡 Monitoring](#monitoring) (3)
 - [⚡ Performance tuning](#performance) (1)
 - [🛡️ High availability](#high-availability) (2)
+- [🗄️ Storage and space](#storage) (1)
 - [🧹 Maintenance](#maintenance) (3)
 - [🚑 Troubleshooting](#troubleshooting) (1)
 
@@ -35,6 +36,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [ag_health.sql](high-availability/ag_health.sql) | Always On Availability Group health in one place: 1. |
 | [replication/p2p_add_drop_article.sql](high-availability/replication/p2p_add_drop_article.sql) | Add or drop a table article in an existing peer-to-peer replication topology, with pre-checks and verification on every node. |
+
+## 🗄️ Storage and space
+<a id="storage"></a>
+
+| Script | What it does |
+|---|---|
+| [largest_tables.sql](storage/largest_tables.sql) | Rank tables by reserved space with row count, data, index and unused size, plus totals per schema. |
 
 ## 🧹 Maintenance
 <a id="maintenance"></a>
