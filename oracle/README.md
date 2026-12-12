@@ -10,6 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🗄️ Storage and space](#storage) (2)
+- [🔐 Security](#security) (1)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -39,5 +40,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [fra_usage.sql](storage/fra_usage.sql) | Fast Recovery Area (FRA) usage: total, used, reclaimable, real "% full" (what is left after Oracle can reclaim obsolete files), and which file types use the space. |
 | [tablespace_usage.sql](storage/tablespace_usage.sql) | Space usage for every permanent and temporary tablespace, including how close each one is to its autoextend maximum. |
+
+## 🔐 Security
+<a id="security"></a>
+
+| Script | What it does |
+|---|---|
+| [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
 
 ⬅️ [Back to all technologies](../README.md)
