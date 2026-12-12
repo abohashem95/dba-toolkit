@@ -10,7 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [⚡ Performance tuning](#performance) (1)
 - [🛡️ High availability](#high-availability) (2)
 - [🗄️ Storage and space](#storage) (2)
-- [🔐 Security](#security) (2)
+- [🔐 Security](#security) (3)
 - [🧹 Maintenance](#maintenance) (4)
 - [🚑 Troubleshooting](#troubleshooting) (1)
 
@@ -52,6 +52,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [database_role_members.sql](security/database_role_members.sql) | List database users with their login, type and database roles, to review who has what in a database. |
+| [security_audit_overview.sql](security/security_audit_overview.sql) | One-pass security overview of a SQL Server instance: logins, server roles, database roles, explicit permissions, CLR assemblies and endpoints. |
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) as a start for a masking review. |
 
 ## 🧹 Maintenance

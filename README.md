@@ -22,7 +22,7 @@ Pick the technology, then the task. Each technology page lists every script with
 | Technology | Scripts | Topics |
 |---|---|---|
 | 🔴 [Oracle Database](oracle/README.md) | 6 | 🩺 Health check, 📡 Monitoring, 💾 Backup and recovery, 🗄️ Storage and space, 🔐 Security |
-| 🟥 [Microsoft SQL Server](sqlserver/README.md) | 15 | 📡 Monitoring, ⚡ Performance tuning, 🛡️ High availability, 🗄️ Storage and space, 🔐 Security, 🧹 Maintenance, 🚑 Troubleshooting |
+| 🟥 [Microsoft SQL Server](sqlserver/README.md) | 16 | 📡 Monitoring, ⚡ Performance tuning, 🛡️ High availability, 🗄️ Storage and space, 🔐 Security, 🧹 Maintenance, 🚑 Troubleshooting |
 | 🐘 [PostgreSQL](postgresql/README.md) | 3 | 📡 Monitoring, 💾 Backup and recovery, 🛡️ High availability |
 | 🐬 [MySQL / MariaDB](mysql/README.md) | 4 | 💾 Backup and recovery |
 | 🍃 [MongoDB](mongodb/README.md) | 5 | 🩺 Health check, 💾 Backup and recovery, 🧱 Installation, ⬆️ Patching and upgrade, 🧹 Maintenance |
