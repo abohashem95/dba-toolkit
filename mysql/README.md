@@ -7,6 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [💾 Backup and recovery](#backup-recovery) (5)
+- [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (1)
 
 ## 💾 Backup and recovery
@@ -19,6 +20,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [xtrabackup/xtrabackup_full.sh](backup-recovery/xtrabackup/xtrabackup_full.sh) | Start a new backup set with a full physical backup, point the "current" symlink at it, and remove backup sets older than KEEP_SETS. |
 | [xtrabackup/xtrabackup_incremental.sh](backup-recovery/xtrabackup/xtrabackup_incremental.sh) | Take an incremental backup on top of the latest backup in the current set (the full backup, or the last incremental). |
 | [xtrabackup/xtrabackup_prepare_restore.sh](backup-recovery/xtrabackup/xtrabackup_prepare_restore.sh) | Prepare a backup set (full + its incrementals, in order) in a separate work directory, then optionally restore it into an empty MySQL data directory. |
+
+## 🗄️ Storage and space
+<a id="storage"></a>
+
+| Script | What it does |
+|---|---|
+| [database_and_table_size.sql](storage/database_and_table_size.sql) | Show the size of every database, the largest tables in one database, and the oldest table creation time per database. |
 
 ## 🔐 Security
 <a id="security"></a>
