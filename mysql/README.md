@@ -6,9 +6,17 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
+- [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (5)
 - [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (1)
+
+## 📡 Monitoring
+<a id="monitoring"></a>
+
+| Script | What it does |
+|---|---|
+| [lock_waits.sql](monitoring/lock_waits.sql) | Find who is blocking whom in MySQL, list long-running transactions and open tables in use. |
 
 ## 💾 Backup and recovery
 <a id="backup-recovery"></a>
