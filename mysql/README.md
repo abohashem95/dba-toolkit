@@ -8,6 +8,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 - [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (5)
+- [🛡️ High availability](#high-availability) (1)
 - [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (1)
 
@@ -28,6 +29,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [xtrabackup/xtrabackup_full.sh](backup-recovery/xtrabackup/xtrabackup_full.sh) | Start a new backup set with a full physical backup, point the "current" symlink at it, and remove backup sets older than KEEP_SETS. |
 | [xtrabackup/xtrabackup_incremental.sh](backup-recovery/xtrabackup/xtrabackup_incremental.sh) | Take an incremental backup on top of the latest backup in the current set (the full backup, or the last incremental). |
 | [xtrabackup/xtrabackup_prepare_restore.sh](backup-recovery/xtrabackup/xtrabackup_prepare_restore.sh) | Prepare a backup set (full + its incrementals, in order) in a separate work directory, then optionally restore it into an empty MySQL data directory. |
+
+## 🛡️ High availability
+<a id="high-availability"></a>
+
+| Script | What it does |
+|---|---|
+| [galera/galera_status.sql](high-availability/galera/galera_status.sql) | Check the health of a Galera cluster node: cluster size, node state, sync status and flow control. |
 
 ## 🗄️ Storage and space
 <a id="storage"></a>
