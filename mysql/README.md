@@ -8,7 +8,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 - [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (5)
-- [🛡️ High availability](#high-availability) (1)
+- [🛡️ High availability](#high-availability) (3)
 - [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (1)
 
@@ -36,6 +36,8 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [galera/galera_status.sql](high-availability/galera/galera_status.sql) | Check the health of a Galera cluster node: cluster size, node state, sync status and flow control. |
+| [proxysql-keepalived/check_proxysql.sh](high-availability/proxysql-keepalived/check_proxysql.sh) | Health check for keepalived: exit 0 when ProxySQL is running and its admin port answers, 1 otherwise. |
+| [proxysql-keepalived/keepalived_proxysql.conf](high-availability/proxysql-keepalived/keepalived_proxysql.conf) | Template for a floating virtual IP across two ProxySQL servers, moved by keepalived when ProxySQL fails. |
 
 ## 🗄️ Storage and space
 <a id="storage"></a>
