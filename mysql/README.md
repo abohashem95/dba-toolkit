@@ -10,7 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (5)
 - [🛡️ High availability](#high-availability) (3)
 - [🗄️ Storage and space](#storage) (1)
-- [🔐 Security](#security) (3)
+- [🔐 Security](#security) (4)
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
@@ -53,6 +53,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [audit/mariadb_server_audit.sql](security/audit/mariadb_server_audit.sql) | Enable the MariaDB Audit Plugin (server_audit) to log connections, DDL and DML to a rotating file. |
 | [audit/percona_audit_log.sql](security/audit/percona_audit_log.sql) | Enable the Percona Server audit log plugin with JSON output and size-based rotation. |
+| [create_application_user.sql](security/create_application_user.sql) | Create least-privilege MySQL / MariaDB application accounts (runtime and schema owner), with optional ProxySQL registration. |
 | [create_backup_user.sql](security/create_backup_user.sql) | Create a least-privilege MySQL / MariaDB account for logical (mysqldump) and physical (XtraBackup) backups. |
 
 ⬅️ [Back to all technologies](../README.md)
