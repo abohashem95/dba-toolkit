@@ -27,6 +27,7 @@ Pick the technology, then the task. Each technology page lists every script with
 | 🐬 [MySQL / MariaDB](mysql/README.md) | 15 | 📡 Monitoring, 💾 Backup and recovery, 🛡️ High availability, 🗄️ Storage and space, 🔐 Security, 🧱 Installation |
 | 🍃 [MongoDB](mongodb/README.md) | 5 | 🩺 Health check, 💾 Backup and recovery, 🧱 Installation, ⬆️ Patching and upgrade, 🧹 Maintenance |
 | 🟡 [ClickHouse](clickhouse/README.md) | 1 | 🩺 Health check |
+| 🐧 [Linux for DBAs](linux/README.md) | 1 | 🔐 Security |
 | 🧰 [Data platform tools (Superset, Trino, Docker)](tools/README.md) | 9 | 📡 Monitoring, 🧱 Installation, 🧹 Maintenance, 🚑 Troubleshooting |
 <!-- INDEX:END -->
 
