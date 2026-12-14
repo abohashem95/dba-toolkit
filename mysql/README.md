@@ -11,6 +11,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🛡️ High availability](#high-availability) (3)
 - [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (4)
+- [🧱 Installation](#installation) (1)
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
@@ -55,5 +56,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [audit/percona_audit_log.sql](security/audit/percona_audit_log.sql) | Enable the Percona Server audit log plugin with JSON output and size-based rotation. |
 | [create_application_user.sql](security/create_application_user.sql) | Create least-privilege MySQL / MariaDB application accounts (runtime and schema owner), with optional ProxySQL registration. |
 | [create_backup_user.sql](security/create_backup_user.sql) | Create a least-privilege MySQL / MariaDB account for logical (mysqldump) and physical (XtraBackup) backups. |
+
+## 🧱 Installation
+<a id="installation"></a>
+
+| Script | What it does |
+|---|---|
+| [galera (guide)](installation/galera/README.md) | Step-by-step setup of a MariaDB Galera cluster on RHEL-compatible Linux, including restart after a full outage. |
 
 ⬅️ [Back to all technologies](../README.md)

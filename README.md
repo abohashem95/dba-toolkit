@@ -24,7 +24,7 @@ Pick the technology, then the task. Each technology page lists every script with
 | 🔴 [Oracle Database](oracle/README.md) | 6 | 🩺 Health check, 📡 Monitoring, 💾 Backup and recovery, 🗄️ Storage and space, 🔐 Security |
 | 🟥 [Microsoft SQL Server](sqlserver/README.md) | 16 | 📡 Monitoring, ⚡ Performance tuning, 🛡️ High availability, 🗄️ Storage and space, 🔐 Security, 🧹 Maintenance, 🚑 Troubleshooting |
 | 🐘 [PostgreSQL](postgresql/README.md) | 3 | 📡 Monitoring, 💾 Backup and recovery, 🛡️ High availability |
-| 🐬 [MySQL / MariaDB](mysql/README.md) | 14 | 📡 Monitoring, 💾 Backup and recovery, 🛡️ High availability, 🗄️ Storage and space, 🔐 Security |
+| 🐬 [MySQL / MariaDB](mysql/README.md) | 15 | 📡 Monitoring, 💾 Backup and recovery, 🛡️ High availability, 🗄️ Storage and space, 🔐 Security, 🧱 Installation |
 | 🍃 [MongoDB](mongodb/README.md) | 5 | 🩺 Health check, 💾 Backup and recovery, 🧱 Installation, ⬆️ Patching and upgrade, 🧹 Maintenance |
 | 🟡 [ClickHouse](clickhouse/README.md) | 1 | 🩺 Health check |
 | 🧰 [Data platform tools (Superset, Trino, Docker)](tools/README.md) | 9 | 📡 Monitoring, 🧱 Installation, 🧹 Maintenance, 🚑 Troubleshooting |
