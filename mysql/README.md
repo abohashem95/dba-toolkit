@@ -12,7 +12,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🛡️ High availability](#high-availability) (3)
 - [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (4)
-- [🧱 Installation](#installation) (1)
+- [🧱 Installation](#installation) (2)
 - [🧹 Maintenance](#maintenance) (1)
 
 ## 🩺 Health check
@@ -73,6 +73,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [galera (guide)](installation/galera/README.md) | Step-by-step setup of a MariaDB Galera cluster on RHEL-compatible Linux, including restart after a full outage. |
+| [lower_case_table_names.md](installation/lower_case_table_names.md) | How to run MySQL 8.0 with case-insensitive table names on Linux, and why it can only be chosen when the data directory is created. |
 
 ## 🧹 Maintenance
 <a id="maintenance"></a>
