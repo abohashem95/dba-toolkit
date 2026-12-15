@@ -12,6 +12,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (4)
 - [🧱 Installation](#installation) (1)
+- [🧹 Maintenance](#maintenance) (1)
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
@@ -63,5 +64,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [galera (guide)](installation/galera/README.md) | Step-by-step setup of a MariaDB Galera cluster on RHEL-compatible Linux, including restart after a full outage. |
+
+## 🧹 Maintenance
+<a id="maintenance"></a>
+
+| Script | What it does |
+|---|---|
+| [generate_foreign_key_ddl.sql](maintenance/generate_foreign_key_ddl.sql) | Generate the DROP, ADD and orphan-check statements for all foreign keys of a database, for reloads and migrations. |
 
 ⬅️ [Back to all technologies](../README.md)
