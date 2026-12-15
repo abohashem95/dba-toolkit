@@ -6,6 +6,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
+- [🩺 Health check](#health-check) (1)
 - [📡 Monitoring](#monitoring) (2)
 - [💾 Backup and recovery](#backup-recovery) (5)
 - [🛡️ High availability](#high-availability) (3)
@@ -13,6 +14,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🔐 Security](#security) (4)
 - [🧱 Installation](#installation) (1)
 - [🧹 Maintenance](#maintenance) (1)
+
+## 🩺 Health check
+<a id="health-check"></a>
+
+| Script | What it does |
+|---|---|
+| [config_review.sql](health-check/config_review.sql) | Show the MySQL settings that most often need tuning, with the values the server is using and the status counters that tell you whether to change them. |
 
 ## 📡 Monitoring
 <a id="monitoring"></a>
