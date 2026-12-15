@@ -6,7 +6,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
-- [📡 Monitoring](#monitoring) (1)
+- [📡 Monitoring](#monitoring) (2)
 - [💾 Backup and recovery](#backup-recovery) (5)
 - [🛡️ High availability](#high-availability) (3)
 - [🗄️ Storage and space](#storage) (1)
@@ -19,6 +19,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [connections_by_user_host.sql](monitoring/connections_by_user_host.sql) | Count current connections per user and client host, with totals, and compare them with max_connections. |
 | [lock_waits.sql](monitoring/lock_waits.sql) | Find who is blocking whom in MySQL, list long-running transactions and open tables in use. |
 
 ## 💾 Backup and recovery
