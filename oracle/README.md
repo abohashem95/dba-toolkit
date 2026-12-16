@@ -11,7 +11,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🗄️ Storage and space](#storage) (2)
 - [🔐 Security](#security) (1)
-- [🧹 Maintenance](#maintenance) (1)
+- [🧹 Maintenance](#maintenance) (2)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -55,5 +55,6 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [adrci_purge.sh](maintenance/adrci_purge.sh) | Purge old ADR diagnostic data (alert, incident, trace, cdump, HM, log) for every ADR home of the current Oracle or Grid environment. |
+| [resize_redo_logs.sql](maintenance/resize_redo_logs.sql) | Step-by-step redo log resize (and standby redo log recreation) for a RAC / Data Guard database, with the checks that must pass before each drop. |
 
 ⬅️ [Back to all technologies](../README.md)
