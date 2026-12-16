@@ -11,6 +11,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🗄️ Storage and space](#storage) (2)
 - [🔐 Security](#security) (1)
+- [🧹 Maintenance](#maintenance) (1)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -47,5 +48,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
+
+## 🧹 Maintenance
+<a id="maintenance"></a>
+
+| Script | What it does |
+|---|---|
+| [adrci_purge.sh](maintenance/adrci_purge.sh) | Purge old ADR diagnostic data (alert, incident, trace, cdump, HM, log) for every ADR home of the current Oracle or Grid environment. |
 
 ⬅️ [Back to all technologies](../README.md)
