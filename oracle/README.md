@@ -7,7 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [🩺 Health check](#health-check) (1)
-- [📡 Monitoring](#monitoring) (1)
+- [📡 Monitoring](#monitoring) (2)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (1)
 - [🗄️ Storage and space](#storage) (2)
@@ -26,6 +26,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [generate_kill_session_commands.sql](monitoring/generate_kill_session_commands.sql) | Generate ALTER SYSTEM KILL SESSION statements for all sessions of one database user on every RAC instance, for review before running. |
 | [log_switch_frequency.sql](monitoring/log_switch_frequency.sql) | Redo log switches per day and per hour, per RAC instance. |
 
 ## 💾 Backup and recovery
