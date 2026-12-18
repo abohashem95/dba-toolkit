@@ -9,6 +9,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🩺 Health check](#health-check) (1)
 - [📡 Monitoring](#monitoring) (1)
 - [💾 Backup and recovery](#backup-recovery) (1)
+- [🛡️ High availability](#high-availability) (1)
 - [🗄️ Storage and space](#storage) (2)
 - [🔐 Security](#security) (1)
 - [🧹 Maintenance](#maintenance) (2)
@@ -33,6 +34,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [rman_backup_status.sql](backup-recovery/rman_backup_status.sql) | Recent RMAN jobs, split into database backups and archivelog backups, with status, duration and output size. |
+
+## 🛡️ High availability
+<a id="high-availability"></a>
+
+| Script | What it does |
+|---|---|
+| [pdb_and_rac_services.sql](high-availability/pdb_and_rac_services.sql) | Create, list, start and remove database services for a PDB and a RAC / Data Guard setup (srvctl and DBMS_SERVICE), plus the ORA-12516 listener check. |
 
 ## 🗄️ Storage and space
 <a id="storage"></a>
