@@ -12,6 +12,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🛡️ High availability](#high-availability) (1)
 - [🗄️ Storage and space](#storage) (2)
 - [🔐 Security](#security) (1)
+- [⬆️ Patching and upgrade](#patching-upgrade) (1)
 - [🧹 Maintenance](#maintenance) (2)
 
 ## 🩺 Health check
@@ -57,6 +58,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
+
+## ⬆️ Patching and upgrade
+<a id="patching-upgrade"></a>
+
+| Script | What it does |
+|---|---|
+| [apply_ru_single_instance.md](patching-upgrade/apply_ru_single_instance.md) | Step-by-step runbook for applying a Release Update to a single-instance Oracle 19c home on Linux with OPatch and datapatch. |
 
 ## 🧹 Maintenance
 <a id="maintenance"></a>
