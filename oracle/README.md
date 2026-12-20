@@ -11,7 +11,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (1)
 - [🗄️ Storage and space](#storage) (6)
-- [🔐 Security](#security) (1)
+- [🔐 Security](#security) (3)
 - [⬆️ Patching and upgrade](#patching-upgrade) (2)
 - [🧹 Maintenance](#maintenance) (2)
 
@@ -61,6 +61,8 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [auditing/audit_trail_purge_job.sql](security/auditing/audit_trail_purge_job.sql) | Creates a scheduled DBMS_AUDIT_MGMT job that purges the standard audit trail (SYS.AUD$) so it does not fill SYSTEM/SYSAUX. |
+| [auditing/audit_trail_queries.sql](security/auditing/audit_trail_queries.sql) | Reads the traditional Oracle audit trail: failed logins, recent sessions, DML by object or action, and configured audit options. |
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
 
 ## ⬆️ Patching and upgrade
