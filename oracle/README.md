@@ -9,7 +9,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🩺 Health check](#health-check) (1)
 - [📡 Monitoring](#monitoring) (2)
 - [💾 Backup and recovery](#backup-recovery) (1)
-- [🛡️ High availability](#high-availability) (1)
+- [🛡️ High availability](#high-availability) (2)
 - [🗄️ Storage and space](#storage) (6)
 - [🔐 Security](#security) (3)
 - [⬆️ Patching and upgrade](#patching-upgrade) (2)
@@ -42,6 +42,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [data-guard/standby_build_rman_restore.md](high-availability/data-guard/standby_build_rman_restore.md) | Step-by-step runbook to seed a physical standby database from an RMAN backup of the primary, with datafile relocation and standby redo logs. |
 | [pdb_and_rac_services.sql](high-availability/pdb_and_rac_services.sql) | Create, list, start and remove database services for a PDB and a RAC / Data Guard setup (srvctl and DBMS_SERVICE), plus the ORA-12516 listener check. |
 
 ## 🗄️ Storage and space
