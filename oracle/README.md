@@ -10,7 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [📡 Monitoring](#monitoring) (3)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (2)
-- [🗄️ Storage and space](#storage) (6)
+- [🗄️ Storage and space](#storage) (7)
 - [🔐 Security](#security) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (2)
 - [🧹 Maintenance](#maintenance) (2)
@@ -55,6 +55,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [asm/asm_diskgroup_space.sql](storage/asm/asm_diskgroup_space.sql) | Shows total, used and free space and percent free for every ASM disk group. |
 | [asm/asm_disks_overview.sql](storage/asm/asm_disks_overview.sql) | Lists every ASM disk with its disk group, size, free space and header status (finds unused candidate disks). |
 | [asm/asm_rebalance_status.sql](storage/asm/asm_rebalance_status.sql) | Shows running ASM rebalance operations with progress and estimated minutes left, across all instances. |
+| [datafile_usage.sql](storage/datafile_usage.sql) | List every datafile with its tablespace, size, maximum autoextend size and whether it can still grow. |
 | [fra_usage.sql](storage/fra_usage.sql) | Fast Recovery Area (FRA) usage: total, used, reclaimable, real "% full" (what is left after Oracle can reclaim obsolete files), and which file types use the space. |
 | [tablespace_usage.sql](storage/tablespace_usage.sql) | Space usage for every permanent and temporary tablespace, including how close each one is to its autoextend maximum. |
 
