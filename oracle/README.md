@@ -13,7 +13,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🛡️ High availability](#high-availability) (2)
 - [🗄️ Storage and space](#storage) (7)
 - [🔐 Security](#security) (4)
-- [⬆️ Patching and upgrade](#patching-upgrade) (2)
+- [⬆️ Patching and upgrade](#patching-upgrade) (3)
 - [🧹 Maintenance](#maintenance) (2)
 
 ## 🩺 Health check
@@ -85,6 +85,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [apply_ru_rac_opatchauto.md](patching-upgrade/apply_ru_rac_opatchauto.md) | Runbook for patching a two-node Oracle 19c RAC (Grid Infrastructure and database homes) node by node with opatchauto. |
 | [apply_ru_single_instance.md](patching-upgrade/apply_ru_single_instance.md) | Step-by-step runbook for applying a Release Update to a single-instance Oracle 19c home on Linux with OPatch and datapatch. |
+| [patch_level_check.sql](patching-upgrade/patch_level_check.sql) | Verifies the patch level of the CDB and every PDB: datapatch history, invalid components and pending plug-in violations. |
 
 ## 🧹 Maintenance
 <a id="maintenance"></a>
