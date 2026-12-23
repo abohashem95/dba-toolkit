@@ -7,7 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [🩺 Health check](#health-check) (1)
-- [📡 Monitoring](#monitoring) (3)
+- [📡 Monitoring](#monitoring) (4)
 - [⚡ Performance tuning](#performance) (1)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (2)
@@ -30,6 +30,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [archive_log_generation.sql](monitoring/archive_log_generation.sql) | Show the number and size of archived redo logs generated per day over the last N days. |
 | [generate_kill_session_commands.sql](monitoring/generate_kill_session_commands.sql) | Generate ALTER SYSTEM KILL SESSION statements for all sessions of one database user on every RAC instance, for review before running. |
+| [locked_objects_and_blocking.sql](monitoring/locked_objects_and_blocking.sql) | Shows who is blocking whom across all instances, which objects are locked by open transactions, and by which sessions. |
 | [log_switch_frequency.sql](monitoring/log_switch_frequency.sql) | Redo log switches per day and per hour, per RAC instance. |
 
 ## ⚡ Performance tuning
