@@ -13,6 +13,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🛡️ High availability](#high-availability) (2)
 - [🗄️ Storage and space](#storage) (7)
 - [🔐 Security](#security) (4)
+- [🧱 Installation](#installation) (1)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (3)
 
@@ -77,6 +78,13 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [auditing/audit_trail_queries.sql](security/auditing/audit_trail_queries.sql) | Reads the traditional Oracle audit trail: failed logins, recent sessions, DML by object or action, and configured audit options. |
 | [create_backup_user.sql](security/create_backup_user.sql) | Create a dedicated least-privilege backup user that connects with the SYSBACKUP privilege for RMAN. |
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
+
+## 🧱 Installation
+<a id="installation"></a>
+
+| Script | What it does |
+|---|---|
+| [dbca_silent_create_database.sh](installation/dbca_silent_create_database.sh) | Creates an Oracle database silently with DBCA: multitenant CDB or non-CDB, on ASM (RAC) or on a file system. |
 
 ## ⬆️ Patching and upgrade
 <a id="patching-upgrade"></a>
