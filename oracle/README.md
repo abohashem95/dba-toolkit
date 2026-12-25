@@ -16,6 +16,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🧱 Installation](#installation) (1)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
+- [🚑 Troubleshooting](#troubleshooting) (1)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -108,5 +109,12 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [convert_table_to_interval_partitioned.sql](maintenance/convert_table_to_interval_partitioned.sql) | Converts an existing table to monthly interval partitioning online and checks the resulting partitions and sizes. |
 | [drop_rac_database.sql](maintenance/drop_rac_database.sql) | Runbook to drop a RAC database, including the fix for ORA-01586 (database must be mounted EXCLUSIVE). |
 | [resize_redo_logs.sql](maintenance/resize_redo_logs.sql) | Step-by-step redo log resize (and standby redo log recreation) for a RAC / Data Guard database, with the checks that must pass before each drop. |
+
+## 🚑 Troubleshooting
+<a id="troubleshooting"></a>
+
+| Script | What it does |
+|---|---|
+| [em_agent_blocked.sh](troubleshooting/em_agent_blocked.sh) | Recovers an Enterprise Manager Cloud Control agent that is blocked or not uploading (clear state, re-upload, raise incoming connection limit). |
 
 ⬅️ [Back to all technologies](../README.md)
