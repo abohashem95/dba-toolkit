@@ -8,7 +8,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 - [🩺 Health check](#health-check) (1)
 - [📡 Monitoring](#monitoring) (4)
-- [⚡ Performance tuning](#performance) (2)
+- [⚡ Performance tuning](#performance) (3)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (2)
 - [🗄️ Storage and space](#storage) (7)
@@ -40,6 +40,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [long_running_sql_awr.sql](performance/long_running_sql_awr.sql) | Finds SQL statements that consumed a lot of elapsed time in AWR history, and shows what a given user was running in a time window (ASH). |
 | [sql_plan_history.sql](performance/sql_plan_history.sql) | Shows every execution plan a SQL_ID has used, with per-execution cost from AWR and the cursor cache, to spot plan changes. |
 | [stats_last_analyzed.sql](performance/stats_last_analyzed.sql) | Shows how fresh optimizer statistics are, per schema, table, partition, column and index. |
 
