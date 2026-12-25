@@ -15,7 +15,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🔐 Security](#security) (5)
 - [🧱 Installation](#installation) (1)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
-- [🧹 Maintenance](#maintenance) (3)
+- [🧹 Maintenance](#maintenance) (4)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -104,6 +104,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [adrci_purge.sh](maintenance/adrci_purge.sh) | Purge old ADR diagnostic data (alert, incident, trace, cdump, HM, log) for every ADR home of the current Oracle or Grid environment. |
 | [archivelog_cleanup.sh](maintenance/archivelog_cleanup.sh) | Deletes archived redo logs older than a retention window with RMAN, so the FRA / archive destination does not fill up. |
+| [convert_table_to_interval_partitioned.sql](maintenance/convert_table_to_interval_partitioned.sql) | Converts an existing table to monthly interval partitioning online and checks the resulting partitions and sizes. |
 | [resize_redo_logs.sql](maintenance/resize_redo_logs.sql) | Step-by-step redo log resize (and standby redo log recreation) for a RAC / Data Guard database, with the checks that must pass before each drop. |
 
 ⬅️ [Back to all technologies](../README.md)
