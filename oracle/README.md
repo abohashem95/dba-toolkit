@@ -7,7 +7,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 ## 📑 Contents
 
 - [🩺 Health check](#health-check) (1)
-- [📡 Monitoring](#monitoring) (5)
+- [📡 Monitoring](#monitoring) (6)
 - [⚡ Performance tuning](#performance) (3)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (3)
@@ -34,6 +34,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [generate_kill_session_commands.sql](monitoring/generate_kill_session_commands.sql) | Generate ALTER SYSTEM KILL SESSION statements for all sessions of one database user on every RAC instance, for review before running. |
 | [locked_objects_and_blocking.sql](monitoring/locked_objects_and_blocking.sql) | Shows who is blocking whom across all instances, which objects are locked by open transactions, and by which sessions. |
 | [log_switch_frequency.sql](monitoring/log_switch_frequency.sql) | Redo log switches per day and per hour, per RAC instance. |
+| [long_running_sessions.sql](monitoring/long_running_sessions.sql) | Lists user sessions that have been active too long, with a WARNING/CRITICAL level and long-operation progress. |
 | [resource_limit_history.sql](monitoring/resource_limit_history.sql) | Shows the history of instance resource usage (sessions, processes, ...) against its limit from AWR snapshots. |
 
 ## ⚡ Performance tuning
