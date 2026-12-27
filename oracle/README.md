@@ -13,7 +13,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🛡️ High availability](#high-availability) (3)
 - [🗄️ Storage and space](#storage) (8)
 - [🔐 Security](#security) (7)
-- [🧱 Installation](#installation) (1)
+- [🧱 Installation](#installation) (2)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
 - [🚑 Troubleshooting](#troubleshooting) (1)
@@ -96,6 +96,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [dbca_silent_create_database.sh](installation/dbca_silent_create_database.sh) | Creates an Oracle database silently with DBCA: multitenant CDB or non-CDB, on ASM (RAC) or on a file system. |
+| [rac_19c_node_prep.sh](installation/rac_19c_node_prep.sh) | Prepares a Linux node for Oracle 19c RAC: packages, OS groups and users, directories and shell environment. |
 
 ## ⬆️ Patching and upgrade
 <a id="patching-upgrade"></a>
