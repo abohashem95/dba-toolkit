@@ -16,7 +16,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🧱 Installation](#installation) (2)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
-- [🚑 Troubleshooting](#troubleshooting) (1)
+- [🚑 Troubleshooting](#troubleshooting) (2)
 
 ## 🩺 Health check
 <a id="health-check"></a>
@@ -125,6 +125,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [archiver_stuck_fra_full.md](troubleshooting/archiver_stuck_fra_full.md) | How to recover from a full Fast Recovery Area that causes a hung database or ORA-03113 at startup, without deleting archived logs from the operating system. |
 | [em_agent_blocked.sh](troubleshooting/em_agent_blocked.sh) | Recovers an Enterprise Manager Cloud Control agent that is blocked or not uploading (clear state, re-upload, raise incoming connection limit). |
 
 ⬅️ [Back to all technologies](../README.md)
