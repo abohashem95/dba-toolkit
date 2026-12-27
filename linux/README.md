@@ -6,7 +6,15 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 ## 📑 Contents
 
+- [🗄️ Storage and space](#storage) (1)
 - [🔐 Security](#security) (1)
+
+## 🗄️ Storage and space
+<a id="storage"></a>
+
+| Script | What it does |
+|---|---|
+| [lvm_db_mount_points.sh](storage/lvm_db_mount_points.sh) | Creates or extends LVM-backed XFS mount points for database software, data and backups. |
 
 ## 🔐 Security
 <a id="security"></a>
