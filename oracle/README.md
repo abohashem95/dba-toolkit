@@ -12,7 +12,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (2)
 - [🗄️ Storage and space](#storage) (7)
-- [🔐 Security](#security) (6)
+- [🔐 Security](#security) (7)
 - [🧱 Installation](#installation) (1)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
@@ -83,6 +83,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [create_backup_user.sql](security/create_backup_user.sql) | Create a dedicated least-privilege backup user that connects with the SYSBACKUP privilege for RMAN. |
 | [create_schema_and_monitoring_user.sql](security/create_schema_and_monitoring_user.sql) | Creates an application schema (own tablespace, quota, minimal privileges) and a separate read-only monitoring user. |
 | [dbsat_setup.sh](security/dbsat_setup.sh) | Creates the least-privilege collection user for Oracle Database Security Assessment Tool (DBSAT) and runs a collect + report cycle. |
+| [inactive_users.sql](security/inactive_users.sql) | Lists open database accounts that have not logged in for N days or never logged in, as candidates for locking. |
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
 
 ## 🧱 Installation
