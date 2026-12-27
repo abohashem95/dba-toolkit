@@ -10,7 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [📡 Monitoring](#monitoring) (5)
 - [⚡ Performance tuning](#performance) (3)
 - [💾 Backup and recovery](#backup-recovery) (1)
-- [🛡️ High availability](#high-availability) (2)
+- [🛡️ High availability](#high-availability) (3)
 - [🗄️ Storage and space](#storage) (7)
 - [🔐 Security](#security) (7)
 - [🧱 Installation](#installation) (1)
@@ -58,6 +58,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [data-guard/standby_build_rman_restore.md](high-availability/data-guard/standby_build_rman_restore.md) | Step-by-step runbook to seed a physical standby database from an RMAN backup of the primary, with datafile relocation and standby redo logs. |
+| [grid_infrastructure_commands.md](high-availability/grid_infrastructure_commands.md) | A quick reference for stopping, starting and checking Oracle Clusterware, ASM, listeners and databases on RAC and Oracle Restart. |
 | [pdb_and_rac_services.sql](high-availability/pdb_and_rac_services.sql) | Create, list, start and remove database services for a PDB and a RAC / Data Guard setup (srvctl and DBMS_SERVICE), plus the ORA-12516 listener check. |
 
 ## 🗄️ Storage and space
