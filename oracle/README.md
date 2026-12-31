@@ -12,7 +12,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (4)
 - [🗄️ Storage and space](#storage) (9)
-- [🔐 Security](#security) (8)
+- [🔐 Security](#security) (9)
 - [🧱 Installation](#installation) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
@@ -91,6 +91,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [create_schema_and_monitoring_user.sql](security/create_schema_and_monitoring_user.sql) | Creates an application schema (own tablespace, quota, minimal privileges) and a separate read-only monitoring user. |
 | [dbsat_setup.sh](security/dbsat_setup.sh) | Creates the least-privilege collection user for Oracle Database Security Assessment Tool (DBSAT) and runs a collect + report cycle. |
 | [inactive_users.sql](security/inactive_users.sql) | Lists open database accounts that have not logged in for N days or never logged in, as candidates for locking. |
+| [password_expiry_report.sql](security/password_expiry_report.sql) | Shows effective password limits per profile and the accounts that are expired, locked or about to expire. |
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
 
 ## 🧱 Installation
