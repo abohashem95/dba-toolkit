@@ -13,7 +13,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🛡️ High availability](#high-availability) (4)
 - [🗄️ Storage and space](#storage) (9)
 - [🔐 Security](#security) (7)
-- [🧱 Installation](#installation) (3)
+- [🧱 Installation](#installation) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
 - [🚑 Troubleshooting](#troubleshooting) (2)
@@ -98,6 +98,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [dbca_silent_create_database.sh](installation/dbca_silent_create_database.sh) | Creates an Oracle database silently with DBCA: multitenant CDB or non-CDB, on ASM (RAC) or on a file system. |
+| [rac_19c_add_node.md](installation/rac_19c_add_node.md) | Runbook for extending an Oracle 19c RAC cluster with one more node: pre-checks, Grid Infrastructure, database home and the new instance. |
 | [rac_19c_install.md](installation/rac_19c_install.md) | Runbook for building a two-node Oracle 19c RAC on prepared Linux servers, from the cluster pre-check to the first database. |
 | [rac_19c_node_prep.sh](installation/rac_19c_node_prep.sh) | Prepares a Linux node for Oracle 19c RAC: packages, OS groups and users, directories and shell environment. |
 
