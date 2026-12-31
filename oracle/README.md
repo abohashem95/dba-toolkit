@@ -12,7 +12,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (4)
 - [🗄️ Storage and space](#storage) (9)
-- [🔐 Security](#security) (7)
+- [🔐 Security](#security) (8)
 - [🧱 Installation](#installation) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
@@ -86,6 +86,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 |---|---|
 | [auditing/audit_trail_purge_job.sql](security/auditing/audit_trail_purge_job.sql) | Creates a scheduled DBMS_AUDIT_MGMT job that purges the standard audit trail (SYS.AUD$) so it does not fill SYSTEM/SYSAUX. |
 | [auditing/audit_trail_queries.sql](security/auditing/audit_trail_queries.sql) | Reads the traditional Oracle audit trail: failed logins, recent sessions, DML by object or action, and configured audit options. |
+| [auditing/unified_audit_purge.sql](security/auditing/unified_audit_purge.sql) | Reports unified audit trail size and purge history, with guarded steps to purge records older than a retention period. |
 | [create_backup_user.sql](security/create_backup_user.sql) | Create a dedicated least-privilege backup user that connects with the SYSBACKUP privilege for RMAN. |
 | [create_schema_and_monitoring_user.sql](security/create_schema_and_monitoring_user.sql) | Creates an application schema (own tablespace, quota, minimal privileges) and a separate read-only monitoring user. |
 | [dbsat_setup.sh](security/dbsat_setup.sh) | Creates the least-privilege collection user for Oracle Database Security Assessment Tool (DBSAT) and runs a collect + report cycle. |
