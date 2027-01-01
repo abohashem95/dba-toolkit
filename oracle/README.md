@@ -10,7 +10,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [📡 Monitoring](#monitoring) (6)
 - [⚡ Performance tuning](#performance) (4)
 - [💾 Backup and recovery](#backup-recovery) (1)
-- [🛡️ High availability](#high-availability) (4)
+- [🛡️ High availability](#high-availability) (5)
 - [🗄️ Storage and space](#storage) (9)
 - [🔐 Security](#security) (9)
 - [🧱 Installation](#installation) (4)
@@ -59,6 +59,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 
 | Script | What it does |
 |---|---|
+| [data-guard/apply_lag_check.sql](high-availability/data-guard/apply_lag_check.sql) | Shows Data Guard transport and apply lag, the last log received and applied per thread, and any archive gap. |
 | [data-guard/protection_modes.md](high-availability/data-guard/protection_modes.md) | How to move between Maximum Performance, Availability and Protection with the broker, verify the result and recover when the primary will not open. |
 | [data-guard/standby_build_rman_restore.md](high-availability/data-guard/standby_build_rman_restore.md) | Step-by-step runbook to seed a physical standby database from an RMAN backup of the primary, with datafile relocation and standby redo logs. |
 | [grid_infrastructure_commands.md](high-availability/grid_infrastructure_commands.md) | A quick reference for stopping, starting and checking Oracle Clusterware, ASM, listeners and databases on RAC and Oracle Restart. |
