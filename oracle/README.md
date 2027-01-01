@@ -15,7 +15,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🔐 Security](#security) (10)
 - [🧱 Installation](#installation) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
-- [🧹 Maintenance](#maintenance) (5)
+- [🧹 Maintenance](#maintenance) (6)
 - [🚑 Troubleshooting](#troubleshooting) (2)
 
 ## 🩺 Health check
@@ -126,6 +126,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [archivelog_cleanup.sh](maintenance/archivelog_cleanup.sh) | Deletes archived redo logs older than a retention window with RMAN, so the FRA / archive destination does not fill up. |
 | [convert_table_to_interval_partitioned.sql](maintenance/convert_table_to_interval_partitioned.sql) | Converts an existing table to monthly interval partitioning online and checks the resulting partitions and sizes. |
 | [drop_rac_database.sql](maintenance/drop_rac_database.sql) | Runbook to drop a RAC database, including the fix for ORA-01586 (database must be mounted EXCLUSIVE). |
+| [rename_pdb.sql](maintenance/rename_pdb.sql) | Runbook to rename a pluggable database, with the checks to run before and after. |
 | [resize_redo_logs.sql](maintenance/resize_redo_logs.sql) | Step-by-step redo log resize (and standby redo log recreation) for a RAC / Data Guard database, with the checks that must pass before each drop. |
 
 ## 🚑 Troubleshooting
