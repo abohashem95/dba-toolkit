@@ -12,7 +12,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (5)
 - [🗄️ Storage and space](#storage) (10)
-- [🔐 Security](#security) (9)
+- [🔐 Security](#security) (10)
 - [🧱 Installation](#installation) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
 - [🧹 Maintenance](#maintenance) (5)
@@ -95,6 +95,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [inactive_users.sql](security/inactive_users.sql) | Lists open database accounts that have not logged in for N days or never logged in, as candidates for locking. |
 | [password_expiry_report.sql](security/password_expiry_report.sql) | Shows effective password limits per profile and the accounts that are expired, locked or about to expire. |
 | [sensitive_column_discovery.sql](security/sensitive_column_discovery.sql) | Find columns whose names suggest personal data (phone, mail, card, national id) in a schema as a start for a masking review. |
+| [user_privileges_report.sql](security/user_privileges_report.sql) | Lists everything one database user can do: roles (including nested ones), system and object privileges, quotas and admin rights. |
 
 ## 🧱 Installation
 <a id="installation"></a>
