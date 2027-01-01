@@ -11,7 +11,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [⚡ Performance tuning](#performance) (4)
 - [💾 Backup and recovery](#backup-recovery) (1)
 - [🛡️ High availability](#high-availability) (5)
-- [🗄️ Storage and space](#storage) (9)
+- [🗄️ Storage and space](#storage) (10)
 - [🔐 Security](#security) (9)
 - [🧱 Installation](#installation) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
@@ -76,6 +76,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [asm/asm_rebalance_status.sql](storage/asm/asm_rebalance_status.sql) | Shows running ASM rebalance operations with progress and estimated minutes left, across all instances. |
 | [asm/move_files_between_diskgroups.md](storage/asm/move_files_between_diskgroups.md) | How to move datafiles, tempfiles and the password file from one ASM disk group to another. |
 | [asm/oracleasm_disks.sh](storage/asm/oracleasm_disks.sh) | Lists, labels and removes ASMLib (oracleasm) disks on Linux, refusing partitions that already hold data. |
+| [database_size.sql](storage/database_size.sql) | Reports the physical size of the database by file type, the size of each PDB and the largest application schemas. |
 | [datafile_usage.sql](storage/datafile_usage.sql) | List every datafile with its tablespace, size, maximum autoextend size and whether it can still grow. |
 | [fra_usage.sql](storage/fra_usage.sql) | Fast Recovery Area (FRA) usage: total, used, reclaimable, real "% full" (what is left after Oracle can reclaim obsolete files), and which file types use the space. |
 | [tablespace_usage.sql](storage/tablespace_usage.sql) | Space usage for every permanent and temporary tablespace, including how close each one is to its autoextend maximum. |
