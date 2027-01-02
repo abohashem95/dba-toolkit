@@ -11,7 +11,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [⚡ Performance tuning](#performance) (4)
 - [💾 Backup and recovery](#backup-recovery) (2)
 - [🛡️ High availability](#high-availability) (5)
-- [🗄️ Storage and space](#storage) (10)
+- [🗄️ Storage and space](#storage) (11)
 - [🔐 Security](#security) (10)
 - [🧱 Installation](#installation) (4)
 - [⬆️ Patching and upgrade](#patching-upgrade) (4)
@@ -81,6 +81,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | [datafile_usage.sql](storage/datafile_usage.sql) | List every datafile with its tablespace, size, maximum autoextend size and whether it can still grow. |
 | [fra_usage.sql](storage/fra_usage.sql) | Fast Recovery Area (FRA) usage: total, used, reclaimable, real "% full" (what is left after Oracle can reclaim obsolete files), and which file types use the space. |
 | [tablespace_usage.sql](storage/tablespace_usage.sql) | Space usage for every permanent and temporary tablespace, including how close each one is to its autoextend maximum. |
+| [undo_usage_and_retention.sql](storage/undo_usage_and_retention.sql) | Shows undo tablespace usage, retention against the longest query, a size estimate and recent ORA-01555 errors. |
 
 ## 🔐 Security
 <a id="security"></a>
