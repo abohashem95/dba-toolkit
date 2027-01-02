@@ -9,7 +9,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 - [🩺 Health check](#health-check) (1)
 - [📡 Monitoring](#monitoring) (6)
 - [⚡ Performance tuning](#performance) (4)
-- [💾 Backup and recovery](#backup-recovery) (1)
+- [💾 Backup and recovery](#backup-recovery) (2)
 - [🛡️ High availability](#high-availability) (5)
 - [🗄️ Storage and space](#storage) (10)
 - [🔐 Security](#security) (10)
@@ -53,6 +53,7 @@ Scripts grouped by task. Every script starts with a header that says what it doe
 | Script | What it does |
 |---|---|
 | [rman_backup_status.sql](backup-recovery/rman_backup_status.sql) | Recent RMAN jobs, split into database backups and archivelog backups, with status, duration and output size. |
+| [rman_full_backup.sh](backup-recovery/rman_full_backup.sh) | Takes an online RMAN backup to disk of the whole database or one PDB, with archived logs, control file and SPFILE. |
 
 ## 🛡️ High availability
 <a id="high-availability"></a>
